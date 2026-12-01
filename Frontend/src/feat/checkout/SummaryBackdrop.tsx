@@ -90,7 +90,10 @@ export function SummaryBackdrop({
               Cantidad: {quantity} {quantity === 1 ? 'unidad' : 'unidades'}
             </p>
             <p className="mt-0.5 text-sm font-bold text-emerald-300">
-              {formatCOPFromCents(productSubtotal)}
+              {formatCOPFromCents(productSubtotal)}{' '}
+              <span className="text-xs font-medium text-indigo-200">
+                + IVA (19%)
+              </span>
             </p>
           </div>
         </div>
