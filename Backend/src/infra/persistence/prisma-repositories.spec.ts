@@ -119,6 +119,7 @@ describe('Prisma Repository Adapters', () => {
           customerId: 'c1',
           quantity: 1,
           productAmountInCents: 1000,
+          ivaInCents: 190,
           baseFeeInCents: 100,
           deliveryFeeInCents: 200,
           totalInCents: 1300,

@@ -69,6 +69,7 @@ export class PrismaTransactionRepository implements TransactionRepositoryPort {
       customerId: record.customerId,
       quantity: record.quantity,
       productAmountInCents: record.productAmountInCents,
+      ivaInCents: Math.round(record.productAmountInCents * 0.19),
       baseFeeInCents: record.baseFeeInCents,
       deliveryFeeInCents: record.deliveryFeeInCents,
       totalInCents: record.totalInCents,

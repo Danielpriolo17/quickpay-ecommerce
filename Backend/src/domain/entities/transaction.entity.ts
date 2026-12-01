@@ -14,6 +14,7 @@ export interface TransactionProps {
   productAmountInCents: number;
   baseFeeInCents: number;
   deliveryFeeInCents: number;
+  ivaInCents: number;
   totalInCents: number;
   status: TransactionStatus;
   externalTransactionId?: string | null;

@@ -44,6 +44,7 @@ describe('Application Use Cases (ROP)', () => {
     customerId: 'cust-1',
     quantity: 2,
     productAmountInCents: 40000000,
+    ivaInCents: 1900000,
     baseFeeInCents: 300000,
     deliveryFeeInCents: 1000000,
     totalInCents: 41300000,
@@ -165,9 +166,10 @@ describe('Application Use Cases (ROP)', () => {
       expect(transactionRepo.create).toHaveBeenCalledWith(
         expect.objectContaining({
           productAmountInCents: 40000000,
+          ivaInCents: 7600000,
           baseFeeInCents: 300000,
           deliveryFeeInCents: 1000000,
-          totalInCents: 41300000,
+          totalInCents: 48900000,
         }),
       );
     });

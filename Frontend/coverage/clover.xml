@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1795638532781" clover="3.2.0">
-  <project timestamp="1795638532781" name="All files">
-    <metrics statements="269" coveredstatements="254" conditionals="171" coveredconditionals="147" methods="70" coveredmethods="64" elements="510" coveredelements="465" complexity="0" loc="269" ncloc="269" packages="7" files="12" classes="12"/>
+<coverage generated="1796156342871" clover="3.2.0">
+  <project timestamp="1796156342871" name="All files">
+    <metrics statements="273" coveredstatements="258" conditionals="173" coveredconditionals="149" methods="70" coveredmethods="64" elements="516" coveredelements="471" complexity="0" loc="273" ncloc="273" packages="7" files="12" classes="12"/>
     <package name="src">
       <metrics statements="40" coveredstatements="38" conditionals="17" coveredconditionals="15" methods="11" coveredmethods="9"/>
       <file name="App.tsx" path="C:\Repositorios\quickpay-ecommerce\Frontend\src\App.tsx">
@@ -84,7 +84,7 @@
       </file>
     </package>
     <package name="src.feat.checkout">
-      <metrics statements="109" coveredstatements="101" conditionals="98" coveredconditionals="82" methods="29" coveredmethods="26"/>
+      <metrics statements="113" coveredstatements="105" conditionals="100" coveredconditionals="84" methods="29" coveredmethods="26"/>
       <file name="PaymentModal.tsx" path="C:\Repositorios\quickpay-ecommerce\Frontend\src\feat\checkout\PaymentModal.tsx">
         <metrics statements="56" coveredstatements="54" conditionals="49" coveredconditionals="47" methods="17" coveredmethods="15"/>
         <line num="1" count="2" type="stmt"/>
@@ -145,22 +145,26 @@
         <line num="476" count="0" type="stmt"/>
       </file>
       <file name="PaymentResultPage.tsx" path="C:\Repositorios\quickpay-ecommerce\Frontend\src\feat\checkout\PaymentResultPage.tsx">
-        <metrics statements="6" coveredstatements="6" conditionals="27" coveredconditionals="23" methods="1" coveredmethods="1"/>
+        <metrics statements="8" coveredstatements="8" conditionals="29" coveredconditionals="25" methods="1" coveredmethods="1"/>
         <line num="1" count="2" type="stmt"/>
         <line num="13" count="2" type="stmt"/>
-        <line num="22" count="2" type="stmt"/>
-        <line num="28" count="4" type="stmt"/>
-        <line num="29" count="4" type="stmt"/>
+        <line num="15" count="2" type="stmt"/>
+        <line num="24" count="2" type="stmt"/>
+        <line num="30" count="4" type="stmt"/>
         <line num="31" count="4" type="stmt"/>
+        <line num="33" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="36" count="4" type="stmt"/>
       </file>
       <file name="SummaryBackdrop.tsx" path="C:\Repositorios\quickpay-ecommerce\Frontend\src\feat\checkout\SummaryBackdrop.tsx">
-        <metrics statements="6" coveredstatements="6" conditionals="14" coveredconditionals="12" methods="1" coveredmethods="1"/>
+        <metrics statements="8" coveredstatements="8" conditionals="14" coveredconditionals="12" methods="1" coveredmethods="1"/>
         <line num="1" count="2" type="stmt"/>
         <line num="14" count="2" type="stmt"/>
-        <line num="36" count="2" type="stmt"/>
-        <line num="50" count="6" type="stmt"/>
-        <line num="51" count="6" type="stmt"/>
+        <line num="16" count="2" type="stmt"/>
+        <line num="38" count="2" type="stmt"/>
+        <line num="52" count="6" type="stmt"/>
         <line num="53" count="6" type="stmt"/>
+        <line num="55" count="6" type="stmt"/>
+        <line num="57" count="6" type="stmt"/>
       </file>
       <file name="checkoutSlice.ts" path="C:\Repositorios\quickpay-ecommerce\Frontend\src\feat\checkout\checkoutSlice.ts">
         <metrics statements="41" coveredstatements="35" conditionals="8" coveredconditionals="0" methods="10" coveredmethods="9"/>
@@ -324,8 +328,8 @@
       <file name="currency.ts" path="C:\Repositorios\quickpay-ecommerce\Frontend\src\utils\currency.ts">
         <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
         <line num="1" count="3" type="stmt"/>
-        <line num="2" count="74" type="stmt"/>
-        <line num="3" count="74" type="stmt"/>
+        <line num="2" count="96" type="stmt"/>
+        <line num="3" count="96" type="stmt"/>
       </file>
     </package>
   </project>

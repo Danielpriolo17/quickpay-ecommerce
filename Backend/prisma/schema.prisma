@@ -56,6 +56,7 @@ model Transaction {
   customerId            String            @map("customer_id")
   quantity              Int               @default(1)
   productAmountInCents  Int               @map("product_amount_in_cents")
+  ivaInCents            Int               @default(0)
   baseFeeInCents        Int               @map("base_fee_in_cents")
   deliveryFeeInCents    Int               @map("delivery_fee_in_cents")
   totalInCents          Int               @map("total_in_cents")

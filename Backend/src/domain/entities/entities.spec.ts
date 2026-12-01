@@ -59,6 +59,7 @@ describe('Domain Entities', () => {
       customerId: 'cust-1',
       quantity: 1,
       productAmountInCents: 100000,
+      ivaInCents: 190000,
       baseFeeInCents: 30000,
       deliveryFeeInCents: 50000,
       totalInCents: 180000,

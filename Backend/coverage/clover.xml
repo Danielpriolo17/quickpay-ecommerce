@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1795636376458" clover="3.2.0">
-  <project timestamp="1795636376458" name="All files">
-    <metrics statements="365" coveredstatements="337" conditionals="107" coveredconditionals="55" methods="124" coveredmethods="121" elements="596" coveredelements="513" complexity="0" loc="365" ncloc="365" packages="8" files="19" classes="19"/>
+<coverage generated="1796155693374" clover="3.2.0">
+  <project timestamp="1796155693374" name="All files">
+    <metrics statements="367" coveredstatements="339" conditionals="107" coveredconditionals="55" methods="124" coveredmethods="121" elements="598" coveredelements="515" complexity="0" loc="367" ncloc="367" packages="8" files="19" classes="19"/>
     <package name="aplication.use_cases">
-      <metrics statements="132" coveredstatements="120" conditionals="44" coveredconditionals="25" methods="28" coveredmethods="26"/>
+      <metrics statements="134" coveredstatements="122" conditionals="44" coveredconditionals="25" methods="28" coveredmethods="26"/>
       <file name="create-transaction.use-case.ts" path="C:\Repositorios\quickpay-ecommerce\Backend\src\aplication\use_cases\create-transaction.use-case.ts">
-        <metrics statements="49" coveredstatements="46" conditionals="16" coveredconditionals="9" methods="12" coveredmethods="12"/>
+        <metrics statements="51" coveredstatements="48" conditionals="16" coveredconditionals="9" methods="12" coveredmethods="12"/>
         <line num="1" count="2" type="stmt"/>
         <line num="6" count="2" type="stmt"/>
         <line num="10" count="2" type="stmt"/>
@@ -14,47 +14,49 @@
         <line num="22" count="2" type="stmt"/>
         <line num="23" count="2" type="stmt"/>
         <line num="24" count="2" type="stmt"/>
-        <line num="27" count="1" type="stmt"/>
-        <line num="31" count="1" type="stmt"/>
-        <line num="61" count="2" type="stmt"/>
-        <line num="64" count="4" type="stmt"/>
+        <line num="26" count="2" type="stmt"/>
+        <line num="29" count="1" type="stmt"/>
+        <line num="33" count="1" type="stmt"/>
+        <line num="63" count="2" type="stmt"/>
         <line num="66" count="4" type="stmt"/>
         <line num="68" count="4" type="stmt"/>
         <line num="70" count="4" type="stmt"/>
         <line num="72" count="4" type="stmt"/>
-        <line num="78" count="4" type="stmt"/>
+        <line num="74" count="4" type="stmt"/>
         <line num="80" count="4" type="stmt"/>
-        <line num="81" count="3" type="stmt"/>
-        <line num="84" count="4" type="stmt"/>
-        <line num="85" count="1" type="stmt"/>
-        <line num="86" count="1" type="stmt"/>
-        <line num="90" count="4" type="stmt"/>
-        <line num="91" count="1" type="stmt"/>
-        <line num="96" count="4" type="cond" truecount="4" falsecount="0"/>
-        <line num="97" count="1" type="stmt"/>
-        <line num="99" count="3" type="stmt"/>
-        <line num="106" count="3" type="stmt"/>
-        <line num="107" count="3" type="stmt"/>
-        <line num="108" count="3" type="cond" truecount="2" falsecount="0"/>
-        <line num="109" count="1" type="stmt"/>
-        <line num="111" count="2" type="cond" truecount="2" falsecount="0"/>
-        <line num="112" count="1" type="stmt"/>
+        <line num="82" count="4" type="stmt"/>
+        <line num="83" count="3" type="stmt"/>
+        <line num="86" count="4" type="stmt"/>
+        <line num="87" count="1" type="stmt"/>
+        <line num="88" count="1" type="stmt"/>
+        <line num="92" count="4" type="stmt"/>
+        <line num="93" count="1" type="stmt"/>
+        <line num="98" count="4" type="cond" truecount="4" falsecount="0"/>
+        <line num="99" count="1" type="stmt"/>
+        <line num="101" count="3" type="stmt"/>
+        <line num="108" count="3" type="stmt"/>
+        <line num="109" count="3" type="stmt"/>
+        <line num="110" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="111" count="1" type="stmt"/>
+        <line num="113" count="2" type="cond" truecount="2" falsecount="0"/>
         <line num="114" count="1" type="stmt"/>
-        <line num="116" count="0" type="stmt"/>
-        <line num="127" count="1" type="stmt"/>
-        <line num="128" count="1" type="stmt"/>
-        <line num="133" count="1" type="stmt"/>
-        <line num="135" count="0" type="stmt"/>
-        <line num="148" count="1" type="stmt"/>
-        <line num="149" count="1" type="stmt"/>
-        <line num="152" count="1" type="stmt"/>
-        <line num="153" count="1" type="stmt"/>
+        <line num="116" count="1" type="stmt"/>
+        <line num="118" count="0" type="stmt"/>
+        <line num="129" count="1" type="stmt"/>
+        <line num="130" count="1" type="stmt"/>
+        <line num="135" count="1" type="stmt"/>
+        <line num="137" count="0" type="stmt"/>
+        <line num="150" count="1" type="stmt"/>
+        <line num="151" count="1" type="stmt"/>
+        <line num="154" count="1" type="stmt"/>
         <line num="155" count="1" type="stmt"/>
-        <line num="157" count="1" type="stmt"/>
-        <line num="159" count="1" type="stmt"/>
-        <line num="170" count="1" type="stmt"/>
-        <line num="179" count="1" type="stmt"/>
-        <line num="181" count="0" type="stmt"/>
+        <line num="156" count="1" type="stmt"/>
+        <line num="158" count="1" type="stmt"/>
+        <line num="160" count="1" type="stmt"/>
+        <line num="162" count="1" type="stmt"/>
+        <line num="174" count="1" type="stmt"/>
+        <line num="183" count="1" type="stmt"/>
+        <line num="185" count="0" type="stmt"/>
       </file>
       <file name="get-products.use-case.ts" path="C:\Repositorios\quickpay-ecommerce\Backend\src\aplication\use_cases\get-products.use-case.ts">
         <metrics statements="16" coveredstatements="15" conditionals="6" coveredconditionals="3" methods="3" coveredmethods="3"/>
@@ -189,19 +191,19 @@
       </file>
       <file name="transaction.entity.ts" path="C:\Repositorios\quickpay-ecommerce\Backend\src\domain\entities\transaction.entity.ts">
         <metrics statements="13" coveredstatements="13" conditionals="0" coveredconditionals="0" methods="12" coveredmethods="12"/>
-        <line num="28" count="4" type="stmt"/>
-        <line num="29" count="11" type="stmt"/>
-        <line num="32" count="11" type="stmt"/>
-        <line num="35" count="5" type="stmt"/>
-        <line num="38" count="4" type="stmt"/>
-        <line num="41" count="4" type="stmt"/>
-        <line num="44" count="5" type="stmt"/>
-        <line num="47" count="4" type="stmt"/>
-        <line num="50" count="4" type="stmt"/>
-        <line num="53" count="2" type="stmt"/>
-        <line num="57" count="6" type="stmt"/>
-        <line num="61" count="4" type="stmt"/>
-        <line num="65" count="8" type="stmt"/>
+        <line num="29" count="4" type="stmt"/>
+        <line num="30" count="11" type="stmt"/>
+        <line num="33" count="11" type="stmt"/>
+        <line num="36" count="5" type="stmt"/>
+        <line num="39" count="4" type="stmt"/>
+        <line num="42" count="4" type="stmt"/>
+        <line num="45" count="5" type="stmt"/>
+        <line num="48" count="4" type="stmt"/>
+        <line num="51" count="4" type="stmt"/>
+        <line num="54" count="2" type="stmt"/>
+        <line num="58" count="6" type="stmt"/>
+        <line num="62" count="4" type="stmt"/>
+        <line num="66" count="8" type="stmt"/>
       </file>
     </package>
     <package name="infra.gateway">

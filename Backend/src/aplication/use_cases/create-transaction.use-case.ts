@@ -23,6 +23,8 @@ import { DomainError } from '../../shared/errors/domain.error';
 import { fail, ok, Result } from '../../shared/rop/result';
 import { FEE_CONFIG, FeeConfig } from '../config/fee.config';
 
+const IVA_RATE = 0.19;
+
 function createUniqueId(): string {
   const cryptoApi = (globalThis as unknown as {
     crypto?: { randomUUID?: () => string };
@@ -149,10 +151,11 @@ export class CreateTransactionUseCase {
       const productAmountInCents = product.calculateSubtotalInCents(
         input.quantity,
       );
+      const ivaInCents = Math.round(productAmountInCents * IVA_RATE);
       const baseFeeInCents = this.feeConfig.baseFeeInCents;
       const deliveryFeeInCents = this.feeConfig.deliveryFeeInCents;
       const totalInCents =
-        productAmountInCents + baseFeeInCents + deliveryFeeInCents;
+        productAmountInCents + ivaInCents + baseFeeInCents + deliveryFeeInCents;
 
       const reference = `TXN-${Date.now()}-${createUniqueId().slice(0, 8).toUpperCase()}`;
 
@@ -162,6 +165,7 @@ export class CreateTransactionUseCase {
         customerId: customer.id,
         quantity: input.quantity,
         productAmountInCents,
+        ivaInCents,
         baseFeeInCents,
         deliveryFeeInCents,
         totalInCents,

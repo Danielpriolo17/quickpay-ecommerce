@@ -12,6 +12,8 @@ import type {
 } from '../../types/store.types';
 import { formatCOPFromCents } from '../../utils/currency';
 
+const IVA_RATE = 0.19;
+
 interface PaymentResultPageProps {
   transaction: TransactionRecord;
   delivery: DeliveryRecord | null;
@@ -27,6 +29,9 @@ export function PaymentResultPage({
 }: PaymentResultPageProps) {
   const isApproved = transaction.status === 'APPROVED';
   const isPending = transaction.status === 'PENDING';
+  const ivaInCents =
+    transaction.ivaInCents ??
+    Math.round(transaction.productAmountInCents * IVA_RATE);
 
   return (
     <section
@@ -100,6 +105,35 @@ export function PaymentResultPage({
             </dd>
           </div>
         )}
+
+        {/* Desglose de costos */}
+        <div className="flex justify-between gap-2 border-t border-slate-200 pt-2.5">
+          <dt className="text-slate-500">
+            Subtotal producto ({transaction.quantity}×)
+          </dt>
+          <dd className="font-semibold text-slate-900">
+            {formatCOPFromCents(transaction.productAmountInCents)}
+          </dd>
+        </div>
+        <div className="flex justify-between gap-2">
+          <dt className="text-slate-500">IVA (19%)</dt>
+          <dd className="font-semibold text-slate-900">
+            {formatCOPFromCents(ivaInCents)}
+          </dd>
+        </div>
+        <div className="flex justify-between gap-2">
+          <dt className="text-slate-500">Tarifa base</dt>
+          <dd className="font-semibold text-slate-900">
+            {formatCOPFromCents(transaction.baseFeeInCents)}
+          </dd>
+        </div>
+        <div className="flex justify-between gap-2">
+          <dt className="text-slate-500">Costo de envío</dt>
+          <dd className="font-semibold text-slate-900">
+            {formatCOPFromCents(transaction.deliveryFeeInCents)}
+          </dd>
+        </div>
+
         <div className="flex justify-between gap-2 border-t border-slate-200 pt-2.5">
           <dt className="font-bold text-slate-900">Total</dt>
           <dd className="font-extrabold text-brand-600">

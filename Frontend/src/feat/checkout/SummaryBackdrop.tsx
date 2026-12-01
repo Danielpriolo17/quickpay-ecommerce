@@ -13,6 +13,8 @@ import type {
 } from '../../types/store.types';
 import { formatCOPFromCents } from '../../utils/currency';
 
+const IVA_RATE = 0.19;
+
 interface SummaryBackdropProps {
   product: Product;
   quantity: number;
@@ -48,7 +50,9 @@ export function SummaryBackdrop({
   onConfirmPayment,
 }: SummaryBackdropProps) {
   const productSubtotal = product.priceInCents * quantity;
-  const totalInCents = productSubtotal + baseFeeInCents + deliveryFeeInCents;
+  const ivaInCents = Math.round(productSubtotal * IVA_RATE);
+  const totalInCents =
+    productSubtotal + ivaInCents + baseFeeInCents + deliveryFeeInCents;
 
   return (
     <section
@@ -108,6 +112,12 @@ export function SummaryBackdrop({
             </dt>
             <dd className="font-semibold text-slate-900">
               {formatCOPFromCents(productSubtotal)}
+            </dd>
+          </div>
+          <div className="flex items-center justify-between">
+            <dt className="text-slate-600">IVA (19%)</dt>
+            <dd className="font-semibold text-slate-900">
+              {formatCOPFromCents(ivaInCents)}
             </dd>
           </div>
           <div className="flex items-center justify-between">

@@ -11,6 +11,7 @@ export interface CreateTransactionData {
   customerId: string;
   quantity: number;
   productAmountInCents: number;
+  ivaInCents: number;
   baseFeeInCents: number;
   deliveryFeeInCents: number;
   totalInCents: number;
